@@ -1,0 +1,7 @@
+def Display():
+    print("Jay Ganesha...")
+    print("Inside Display")
+    
+Display()
+Display()
+print("End of Application")
