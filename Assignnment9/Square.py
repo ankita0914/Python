@@ -1,4 +1,11 @@
-def Square(num):
-    print(num * num)
+def Square(No):
+    print("Square:", No * No)
 
-Square(5)
+
+def main():
+    No = int(input("Enter a number: "))
+    Square(No)
+
+
+if __name__ == "__main__":
+    main()

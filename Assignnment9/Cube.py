@@ -1,4 +1,11 @@
-def Cube(num):
-    print(num * num * num)
+def Cube(No):
+    print("Cube:", No * No * No)
 
-Cube(5)
+
+def main():
+    No = int(input("Enter a number: "))
+    Cube(No)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,7 +1,14 @@
-def Divisible(num):
-    if num % 3 == 0 and num % 5 == 0:
+def ChkDivisible(No):
+    if No % 3 == 0 and No % 5 == 0:
         print("Divisible by 3 and 5")
     else:
-        print("Not divisible by 3 and 5")
+        print("Not Divisible by 3 and 5")
 
-Divisible(15)
+
+def main():
+    No = int(input("Enter a number: "))
+    ChkDivisible(No)
+
+
+if __name__ == "__main__":
+    main()
